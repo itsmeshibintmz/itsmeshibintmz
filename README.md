@@ -129,11 +129,6 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 📺&nbsp;Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Bro says he knows a spot.](https://www.youtube.com/watch?v=2aO0sskf7_Y)
-- [NFS Unbound Intro - 4K Gameplay](https://www.youtube.com/watch?v=88Zg2PfMXfA)
-- [Need For Speed Unbound - Gameplay](https://www.youtube.com/watch?v=FOTuAbkwRFg)
-- [GTA V - Gameplay](https://www.youtube.com/watch?v=Ca4fXb1uUdM)
-- [NFS Most Wanted - Blacklist #15](https://www.youtube.com/watch?v=ZrMinqzYYVk)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCTm_fmEE-cRBjyqM_noDEZA)
@@ -148,9 +143,9 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 
 #### 🚀 Latest releases I've contributed to
 
-- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 4 days ago) - 📼 The missing YouTube and YouTube Music macOS app
-- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 5 days ago) - The macOS Netflix app Apple users deserved.
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.6.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0), 1 week ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 6 days ago) - 📼 The missing YouTube and YouTube Music macOS app
+- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 1 week ago) - The macOS Netflix app Apple users deserved.
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.6.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0), 2 weeks ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 - [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 1 month ago) - SwipeRight app — public release info and card data
 - [itsmeshibintmz/instachat](https://github.com/itsmeshibintmz/instachat) ([v2.3.0](https://github.com/itsmeshibintmz/instachat/releases/tag/v2.3.0), 2 months ago) - Instachat : Your Instagram DMs. Without Instagram.
 
