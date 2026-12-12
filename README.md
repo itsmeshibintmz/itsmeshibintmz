@@ -129,11 +129,6 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 📺&nbsp;Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Bro says he knows a spot.](https://www.youtube.com/watch?v=2aO0sskf7_Y)
-- [NFS Unbound Intro - 4K Gameplay](https://www.youtube.com/watch?v=88Zg2PfMXfA)
-- [Need For Speed Unbound - Gameplay](https://www.youtube.com/watch?v=FOTuAbkwRFg)
-- [GTA V - Gameplay](https://www.youtube.com/watch?v=Ca4fXb1uUdM)
-- [NFS Most Wanted - Blacklist #15](https://www.youtube.com/watch?v=ZrMinqzYYVk)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCTm_fmEE-cRBjyqM_noDEZA)
@@ -148,15 +143,15 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 
 #### 🚀 Latest releases I've contributed to
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0), 3 days ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0), 4 days ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 - [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 1 week ago) - 📼 The missing YouTube and YouTube Music macOS app
-- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 1 week ago) - The macOS Netflix app Apple users deserved.
+- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 2 weeks ago) - The macOS Netflix app Apple users deserved.
 - [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 1 month ago) - SwipeRight app — public release info and card data
 - [itsmeshibintmz/instachat](https://github.com/itsmeshibintmz/instachat) ([v2.3.0](https://github.com/itsmeshibintmz/instachat/releases/tag/v2.3.0), 2 months ago) - Instachat : Your Instagram DMs. Without Instagram.
 
 #### ⭐ Recent Stars
 
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS. (today)
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS. (1 day ago)
 - [fxgl/steamac](https://github.com/fxgl/steamac) - Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun &#43; Venus &#43; MoltenVK, controllers, CoreAudio sound (2 weeks ago)
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) (2 weeks ago)
 - [midplane/taar](https://github.com/midplane/taar) - Private line for your family (2 weeks ago)
