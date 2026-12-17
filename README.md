@@ -129,11 +129,6 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 📺&nbsp;Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Bro says he knows a spot.](https://www.youtube.com/watch?v=2aO0sskf7_Y)
-- [NFS Unbound Intro - 4K Gameplay](https://www.youtube.com/watch?v=88Zg2PfMXfA)
-- [Need For Speed Unbound - Gameplay](https://www.youtube.com/watch?v=FOTuAbkwRFg)
-- [GTA V - Gameplay](https://www.youtube.com/watch?v=Ca4fXb1uUdM)
-- [NFS Most Wanted - Blacklist #15](https://www.youtube.com/watch?v=ZrMinqzYYVk)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCTm_fmEE-cRBjyqM_noDEZA)
@@ -156,8 +151,8 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 
 #### ⭐ Recent Stars
 
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS. (5 days ago)
-- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun &#43; Venus &#43; MoltenVK, controllers, CoreAudio sound (2 weeks ago)
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS. (6 days ago)
+- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun &#43; Venus &#43; MoltenVK, controllers, CoreAudio sound (3 weeks ago)
 - [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) (3 weeks ago)
 - [midplane/taar](https://github.com/midplane/taar) - Private line for your family (3 weeks ago)
 - [opencoredev/islandcn](https://github.com/opencoredev/islandcn) - The open-source Dynamic Island for React, installed with shadcn. (3 weeks ago)
