@@ -129,29 +129,24 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 📺&nbsp;Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Bro says he knows a spot.](https://www.youtube.com/watch?v=2aO0sskf7_Y)
-- [NFS Unbound Intro - 4K Gameplay](https://www.youtube.com/watch?v=88Zg2PfMXfA)
-- [Need For Speed Unbound - Gameplay](https://www.youtube.com/watch?v=FOTuAbkwRFg)
-- [GTA V - Gameplay](https://www.youtube.com/watch?v=Ca4fXb1uUdM)
-- [NFS Most Wanted - Blacklist #15](https://www.youtube.com/watch?v=ZrMinqzYYVk)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCTm_fmEE-cRBjyqM_noDEZA)
 
 #### 🔨 My recent Pull Requests
 
+- [Register shibin.is-a.dev](https://github.com/is-a-dev/register/pull/66491) on [is-a-dev/register](https://github.com/is-a-dev/register) (today)
 - [Fix Bluetooth connection state during startup](https://github.com/itsmeshibintmz/nothing-x-mac/pull/1) on [itsmeshibintmz/nothing-x-mac](https://github.com/itsmeshibintmz/nothing-x-mac) (3 weeks ago)
 - [Fix Bluetooth connection state during startup](https://github.com/yashraut362/nothing-x-mac/pull/6) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (3 weeks ago)
 - [Update app and menu bar icons](https://github.com/yashraut362/nothing-x-mac/pull/4) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (3 weeks ago)
 - [SHOWCASE: add Spider-Man theme and rotating screensaver for Xiaomi MiTV-MOSR1](https://github.com/Gathin23/cleanyourtv/pull/3108) on [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (1 month ago)
-- [SHOWCASE: add Spider-Man theme and rotating screensaver for Xiaomi MiTV-MOSR1](https://github.com/Gathin23/cleanyourtv/pull/3047) on [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 1 day ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
+- [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 2 days ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0), 1 week ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 - [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 2 weeks ago) - 📼 The missing YouTube and YouTube Music macOS app
-- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 2 weeks ago) - The macOS Netflix app Apple users deserved.
+- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 3 weeks ago) - The macOS Netflix app Apple users deserved.
 - [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 1 month ago) - SwipeRight app — public release info and card data
 
 #### ⭐ Recent Stars
