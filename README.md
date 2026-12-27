@@ -105,9 +105,11 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 <!--START_SECTION:waka-->
 
 ```txt
-Other        26 mins               █████████████▒░░░░░░░░░░░   53.39 %
-JavaScript   22 mins               ███████████░░░░░░░░░░░░░░   44.42 %
-CSS          1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.19 %
+JavaScript   38 mins               █████████▒░░░░░░░░░░░░░░░   37.20 %
+Other        26 mins               ██████▓░░░░░░░░░░░░░░░░░░   26.30 %
+YAML         21 mins               █████▒░░░░░░░░░░░░░░░░░░░   20.87 %
+TypeScript   10 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.88 %
+CSS          3 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.13 %
 ```
 
 <!--END_SECTION:waka-->
