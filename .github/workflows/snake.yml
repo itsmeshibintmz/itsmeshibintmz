@@ -1,22 +1,18 @@
 name: Generate Contribution Snake SVG
 
 on:
-  # run automatically at 0 o'clock
   schedule:
-    - cron: "30 19 * * *"  # 1:00 AM IST (UTC+5:30)
-  
-  # allows to manually run the job at any time
+    - cron: "30 19 * * *"
   workflow_dispatch:
-  
-  # run on every push on the main branch
   push:
-    branches:
-    - main
-    
-  
+    branches: [main]
+
+permissions: {}
 
 jobs:
   generate-snake:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     

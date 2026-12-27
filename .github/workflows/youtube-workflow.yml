@@ -4,13 +4,14 @@ on:
     - cron: '0 20 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency: profile-readme
 
 jobs:
   update-readme-with-youtube:
+    permissions:
+      contents: write
     name: Update this repo's README with latest videos from YouTube
     runs-on: ubuntu-latest
     steps:

@@ -9,13 +9,14 @@ on:
   schedule:
     - cron: '35 19 * * *'
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency: profile-readme
 
 jobs:
   markscribe:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Harden Runner
@@ -70,5 +71,4 @@ jobs:
         with:
           commit_message: 'chore: update generated README [skip ci]'
           branch: main
-        env:
-          GITHUB_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
+          file_pattern: README.md

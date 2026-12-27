@@ -5,13 +5,14 @@ on:
   schedule:
     - cron: '55 19 * * *'
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency: profile-readme
 
 jobs:
   update-readme:
+    permissions:
+      contents: write
     name: Update this repo's README
     runs-on: ubuntu-latest
     steps:
