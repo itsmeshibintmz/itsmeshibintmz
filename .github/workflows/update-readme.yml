@@ -3,10 +3,12 @@ name: Waka - Readme
 on:
   workflow_dispatch:
   schedule:
-    # Runs at 1:25 AM IST (19:55 UTC) daily — step 2 of 3 in the update chain
-    # Must run AFTER readme-scribe (1:05 AM IST) which creates the waka markers
-    # Order: readme-scribe (1:05 IST) → waka-readme (1:25 IST) → youtube (1:30 IST)
     - cron: '55 19 * * *'
+
+permissions:
+  contents: write
+
+concurrency: profile-readme
 
 jobs:
   update-readme:
@@ -18,6 +20,6 @@ jobs:
         with:
           egress-policy: audit
 
-      - uses: athul/waka-readme@8539bedb8277066fc9fe1b47d1f9b108eb866494 # v0.3.1
+      - uses: athul/waka-readme@8991b596d85696d98ea96f775390a1bbe266c8c9 # WakaTime OAuth support
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}

@@ -7,12 +7,12 @@ on:
     paths:
       - "templates/README.md.tpl"  # only re-run when the template itself changes
   schedule:
-    # Runs at 1:05 AM IST (19:35 UTC) daily — step 1 of 3 in the update chain
-    # Order: readme-scribe (1:05 IST) → waka-readme (1:25 IST) → youtube (1:30 IST)
     - cron: '35 19 * * *'
 
 permissions:
   contents: write
+
+concurrency: profile-readme
 
 jobs:
   markscribe:
@@ -24,6 +24,8 @@ jobs:
           egress-policy: audit
 
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          ref: main
 
       - uses: muesli/readme-scribe@5a187a2a36ef894335f17a7d01c32b0e28c6d948 # v0.1
         env:
@@ -43,13 +45,26 @@ jobs:
           ")
           sed -i "s/I graduated with a degree/I'm $AGE years old and graduated with a degree/" README.md
 
-      - name: Ensure waka and YouTube section markers exist
+      - name: Preserve the last published stats and videos
         run: |
-          # Only inject markers if they don't already exist (idempotent)
-          grep -q '<!--START_SECTION:waka-->' README.md || \
-            sed -i 's/📊 \*\*\&nbsp;this week i spent my time on:\*\*/📊 **\&nbsp;this week i spent my time on:**\n\n<!--START_SECTION:waka-->\n<!--END_SECTION:waka-->/' README.md
-          grep -q '<!-- YOUTUBE:START -->' README.md || \
-            sed -i 's/📺\&nbsp;Latest YouTube Videos/📺\&nbsp;Latest YouTube Videos\n\n<!-- YOUTUBE:START -->\n<!-- YOUTUBE:END -->/' README.md
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import subprocess
+
+          readme = Path("README.md")
+          generated = readme.read_text()
+          previous = subprocess.check_output(["git", "show", "HEAD:README.md"], text=True)
+          for placeholder, start, end in [
+              ("WAKA_SECTION_PLACEHOLDER", "<!--START_SECTION:waka-->", "<!--END_SECTION:waka-->"),
+              ("YOUTUBE_SECTION_PLACEHOLDER", "<!-- YOUTUBE:START -->", "<!-- YOUTUBE:END -->"),
+          ]:
+              if generated.count(placeholder) != 1 or previous.count(start) != 1 or previous.count(end) != 1:
+                  raise SystemExit(f"Missing or duplicate marker for {placeholder}")
+              first = previous.index(start)
+              last = previous.index(end, first) + len(end)
+              generated = generated.replace(placeholder, previous[first:last])
+          readme.write_text(generated)
+          PYTHON
 
       - uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6
         with:

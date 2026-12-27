@@ -1,11 +1,13 @@
 name: Latest YouTube Videos
 on:
   schedule:
-    # Runs at 1:30 AM IST (20:00 UTC) daily — step 3 of 3 in the update chain
-    # Must run AFTER readme-scribe (1:05 AM IST) which creates the YouTube markers
-    # Order: readme-scribe (1:05 IST) → waka-readme (1:25 IST) → youtube (1:30 IST)
     - cron: '0 20 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-readme
 
 jobs:
   update-readme-with-youtube:
@@ -18,8 +20,12 @@ jobs:
           egress-policy: audit
 
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          ref: main
       - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1
         with:
           comment_tag_name: "YOUTUBE"
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCTm_fmEE-cRBjyqM_noDEZA"
           max_post_count: "5"
+          retry_count: "3"
+          retry_wait_time: "10"

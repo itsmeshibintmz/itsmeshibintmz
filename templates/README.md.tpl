@@ -100,7 +100,9 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 <img src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=eclipse&logoColor=white" />
 </p>
 
-📊 **&nbsp;this week i spent my time on:** 
+📊 **&nbsp;this week i spent my time on:**
+
+WAKA_SECTION_PLACEHOLDER
 
 ### :muscle:&nbsp;Things I'm currently challenging myself with:
 - Code exercises every day!
@@ -128,6 +130,8 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=itsmeshibintmz&theme=transparent&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" /></a> -->
 
 📺&nbsp;Latest YouTube Videos
+
+YOUTUBE_SECTION_PLACEHOLDER
 
 ➡️ [more videos...](https://www.youtube.com/channel/UCTm_fmEE-cRBjyqM_noDEZA)
 
