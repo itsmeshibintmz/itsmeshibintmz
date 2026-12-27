@@ -103,6 +103,13 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 📊 **&nbsp;this week i spent my time on:**
 
 <!--START_SECTION:waka-->
+
+```txt
+Other        26 mins               █████████████▒░░░░░░░░░░░   53.39 %
+JavaScript   22 mins               ███████████░░░░░░░░░░░░░░   44.42 %
+CSS          1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.19 %
+```
+
 <!--END_SECTION:waka-->
 
 ### :muscle:&nbsp;Things I'm currently challenging myself with:
