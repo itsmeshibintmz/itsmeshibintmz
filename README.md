@@ -103,7 +103,7 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 📊 **&nbsp;this week i spent my time on:**
 
 <!--START_SECTION:waka-->
-<!--END_SECTION:waka--> 
+<!--END_SECTION:waka-->
 
 ### :muscle:&nbsp;Things I'm currently challenging myself with:
 - Code exercises every day!
@@ -140,27 +140,27 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 
 #### 🔨 My recent Pull Requests
 
-- [Register shibin.is-a.dev](https://github.com/is-a-dev/register/pull/66491) on [is-a-dev/register](https://github.com/is-a-dev/register) (today)
-- [Fix Bluetooth connection state during startup](https://github.com/itsmeshibintmz/nothing-x-mac/pull/1) on [itsmeshibintmz/nothing-x-mac](https://github.com/itsmeshibintmz/nothing-x-mac) (3 weeks ago)
-- [Fix Bluetooth connection state during startup](https://github.com/yashraut362/nothing-x-mac/pull/6) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (3 weeks ago)
-- [Update app and menu bar icons](https://github.com/yashraut362/nothing-x-mac/pull/4) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (3 weeks ago)
+- [Register shibin.is-a.dev](https://github.com/is-a-dev/register/pull/66491) on [is-a-dev/register](https://github.com/is-a-dev/register) (1 week ago)
+- [Fix Bluetooth connection state during startup](https://github.com/itsmeshibintmz/nothing-x-mac/pull/1) on [itsmeshibintmz/nothing-x-mac](https://github.com/itsmeshibintmz/nothing-x-mac) (1 month ago)
+- [Fix Bluetooth connection state during startup](https://github.com/yashraut362/nothing-x-mac/pull/6) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (1 month ago)
+- [Update app and menu bar icons](https://github.com/yashraut362/nothing-x-mac/pull/4) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (1 month ago)
 - [SHOWCASE: add Spider-Man theme and rotating screensaver for Xiaomi MiTV-MOSR1](https://github.com/Gathin23/cleanyourtv/pull/3108) on [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 2 days ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0), 1 week ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 2 weeks ago) - 📼 The missing YouTube and YouTube Music macOS app
-- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 3 weeks ago) - The macOS Netflix app Apple users deserved.
-- [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 1 month ago) - SwipeRight app — public release info and card data
+- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.16.1](https://github.com/sozercan/kaset/releases/tag/v0.16.1), 4 days ago) - 📼 The missing YouTube and YouTube Music macOS app
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0), 6 days ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 1 week ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
+- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 4 weeks ago) - The macOS Netflix app Apple users deserved.
+- [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 2 months ago) - SwipeRight app — public release info and card data
 
 #### ⭐ Recent Stars
 
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS. (1 week ago)
-- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve&#39;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun &#43; Venus &#43; MoltenVK, controllers, CoreAudio sound (3 weeks ago)
-- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) (3 weeks ago)
-- [midplane/taar](https://github.com/midplane/taar) - Private line for your family (3 weeks ago)
-- [opencoredev/islandcn](https://github.com/opencoredev/islandcn) - The open-source Dynamic Island for React, installed with shadcn. (3 weeks ago)
+- [rpinho/coital-bench](https://github.com/rpinho/coital-bench) - COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs (1 day ago)
+- [woshimaniubi8/CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) - 基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499&#43;KernelSU越狱模式  (1 day ago)
+- [SlimeCodex/Booboink](https://github.com/SlimeCodex/Booboink) - A browser jiggle physics toy for phones and desktops, built with Three.js and Blender. (3 days ago)
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps (3 days ago)
+- [anthropics/rattle](https://github.com/anthropics/rattle) -  (6 days ago)
 
 ### 👨🏻‍🤝‍👨🏻 Support Me
 
