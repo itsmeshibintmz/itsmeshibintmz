@@ -157,19 +157,19 @@ CSS          3 mins                ▓░░░░░░░░░░░░░░
 
 #### 🚀 Latest releases I've contributed to
 
-- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.16.1](https://github.com/sozercan/kaset/releases/tag/v0.16.1), 4 days ago) - 📼 The missing YouTube and YouTube Music macOS app
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0), 6 days ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.16.1](https://github.com/sozercan/kaset/releases/tag/v0.16.1), 5 days ago) - 📼 The missing YouTube and YouTube Music macOS app
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0), 1 week ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 - [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 1 week ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
-- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 4 weeks ago) - The macOS Netflix app Apple users deserved.
+- [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 1 month ago) - The macOS Netflix app Apple users deserved.
 - [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 2 months ago) - SwipeRight app — public release info and card data
 
 #### ⭐ Recent Stars
 
-- [rpinho/coital-bench](https://github.com/rpinho/coital-bench) - COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs (1 day ago)
-- [woshimaniubi8/CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) - 基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499&#43;KernelSU越狱模式  (1 day ago)
-- [SlimeCodex/Booboink](https://github.com/SlimeCodex/Booboink) - A browser jiggle physics toy for phones and desktops, built with Three.js and Blender. (3 days ago)
-- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps (3 days ago)
-- [anthropics/rattle](https://github.com/anthropics/rattle) -  (6 days ago)
+- [ashhart/Orbit](https://github.com/ashhart/Orbit) - iOS app for controlling your fleet.   (today)
+- [rpinho/coital-bench](https://github.com/rpinho/coital-bench) - COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs (2 days ago)
+- [woshimaniubi8/CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) - 基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499&#43;KernelSU越狱模式  (2 days ago)
+- [SlimeCodex/Booboink](https://github.com/SlimeCodex/Booboink) - A browser jiggle physics toy for phones and desktops, built with Three.js and Blender. (4 days ago)
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps (4 days ago)
 
 ### 👨🏻‍🤝‍👨🏻 Support Me
 
