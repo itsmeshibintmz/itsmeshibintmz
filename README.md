@@ -157,19 +157,19 @@ Smarty       2 mins                █░░░░░░░░░░░░░░
 
 #### 🚀 Latest releases I've contributed to
 
+- [itsmeshibintmz/universal-tv-remote](https://github.com/itsmeshibintmz/universal-tv-remote) ([v1.0.3](https://github.com/itsmeshibintmz/universal-tv-remote/releases/tag/v1.0.3), today) - A Material 3 remote for Android TV and Google TV over your home network.
 - [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.16.1](https://github.com/sozercan/kaset/releases/tag/v0.16.1), 1 week ago) - 📼 The missing YouTube and YouTube Music macOS app
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0), 1 week ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 1 week ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
+- [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 2 weeks ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
 - [itsmeshibintmz/netflix-mac](https://github.com/itsmeshibintmz/netflix-mac) ([v.2.4.6](https://github.com/itsmeshibintmz/netflix-mac/releases/tag/v.2.4.6), 1 month ago) - The macOS Netflix app Apple users deserved.
-- [itsmeshibintmz/swiperight-data](https://github.com/itsmeshibintmz/swiperight-data) ([v1.8.2](https://github.com/itsmeshibintmz/swiperight-data/releases/tag/v1.8.2), 2 months ago) - SwipeRight app — public release info and card data
 
 #### ⭐ Recent Stars
 
-- [WindySha/WinDroid](https://github.com/WindySha/WinDroid) - Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. (today)
-- [ashhart/Orbit](https://github.com/ashhart/Orbit) - iOS app for controlling your fleet.   (2 days ago)
-- [rpinho/coital-bench](https://github.com/rpinho/coital-bench) - COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs (4 days ago)
-- [woshimaniubi8/CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) - 基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499&#43;KernelSU越狱模式  (4 days ago)
-- [SlimeCodex/Booboink](https://github.com/SlimeCodex/Booboink) - A browser jiggle physics toy for phones and desktops, built with Three.js and Blender. (6 days ago)
+- [TheBobPony/WinLeapgrade](https://github.com/TheBobPony/WinLeapgrade) - Upgrade Windows 2000, XP, Vista and 7 straight to much newer Windows and keep files, settings and programs. Patches your own setup ISO. (today)
+- [Dipti926/AritraShield](https://github.com/Dipti926/AritraShield) - A new take on the no-root firewall implementation for Android with additional features of increasing internet speed through network binding and adblocking  (today)
+- [WindySha/WinDroid](https://github.com/WindySha/WinDroid) - Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. (1 day ago)
+- [ashhart/Orbit](https://github.com/ashhart/Orbit) - iOS app for controlling your fleet.   (3 days ago)
+- [rpinho/coital-bench](https://github.com/rpinho/coital-bench) - COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs (5 days ago)
 
 ### 👨🏻‍🤝‍👨🏻 Support Me
 
