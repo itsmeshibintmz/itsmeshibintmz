@@ -105,11 +105,11 @@ I'm also an open-source enthusiast. I learned a lot from the open-source communi
 <!--START_SECTION:waka-->
 
 ```txt
-YAML         21 mins               █████████▒░░░░░░░░░░░░░░░   37.50 %
-JavaScript   16 mins               ███████▒░░░░░░░░░░░░░░░░░   29.75 %
-TypeScript   10 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.76 %
-CSS          5 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.28 %
-Smarty       2 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.71 %
+Other        58 mins               ████████████░░░░░░░░░░░░░   48.56 %
+YAML         21 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.62 %
+JavaScript   16 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.98 %
+TypeScript   10 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 %
+CSS          5 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.83 %
 ```
 
 <!--END_SECTION:waka-->
