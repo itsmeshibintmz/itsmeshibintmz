@@ -153,11 +153,11 @@ Smarty       2 mins                █▒░░░░░░░░░░░░░
 - [Fix Bluetooth connection state during startup](https://github.com/itsmeshibintmz/nothing-x-mac/pull/1) on [itsmeshibintmz/nothing-x-mac](https://github.com/itsmeshibintmz/nothing-x-mac) (1 month ago)
 - [Fix Bluetooth connection state during startup](https://github.com/yashraut362/nothing-x-mac/pull/6) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (1 month ago)
 - [Update app and menu bar icons](https://github.com/yashraut362/nothing-x-mac/pull/4) on [yashraut362/nothing-x-mac](https://github.com/yashraut362/nothing-x-mac) (1 month ago)
-- [SHOWCASE: add Spider-Man theme and rotating screensaver for Xiaomi MiTV-MOSR1](https://github.com/Gathin23/cleanyourtv/pull/3108) on [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (1 month ago)
+- [SHOWCASE: add Spider-Man theme and rotating screensaver for Xiaomi MiTV-MOSR1](https://github.com/Gathin23/cleanyourtv/pull/3108) on [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (2 months ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [itsmeshibintmz/universal-tv-remote](https://github.com/itsmeshibintmz/universal-tv-remote) ([v1.0.3](https://github.com/itsmeshibintmz/universal-tv-remote/releases/tag/v1.0.3), today) - A Material 3 remote for Android TV and Google TV over your home network.
+- [itsmeshibintmz/universal-tv-remote](https://github.com/itsmeshibintmz/universal-tv-remote) ([v1.0.3](https://github.com/itsmeshibintmz/universal-tv-remote/releases/tag/v1.0.3), 1 day ago) - A Material 3 remote for Android TV and Google TV over your home network.
 - [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.16.1](https://github.com/sozercan/kaset/releases/tag/v0.16.1), 1 week ago) - 📼 The missing YouTube and YouTube Music macOS app
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) ([v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0), 1 week ago) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 - [itsmeshibintmz/trainradar-mobile](https://github.com/itsmeshibintmz/trainradar-mobile) ([v1.0.0](https://github.com/itsmeshibintmz/trainradar-mobile/releases/tag/v1.0.0), 2 weeks ago) - An unofficial TrainRadar client for Android and iOS built with Flutter.
@@ -165,11 +165,11 @@ Smarty       2 mins                █▒░░░░░░░░░░░░░
 
 #### ⭐ Recent Stars
 
-- [TheBobPony/WinLeapgrade](https://github.com/TheBobPony/WinLeapgrade) - Upgrade Windows 2000, XP, Vista and 7 straight to much newer Windows and keep files, settings and programs. Patches your own setup ISO. (today)
-- [Dipti926/AritraShield](https://github.com/Dipti926/AritraShield) - A new take on the no-root firewall implementation for Android with additional features of increasing internet speed through network binding and adblocking  (today)
-- [WindySha/WinDroid](https://github.com/WindySha/WinDroid) - Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. (1 day ago)
-- [ashhart/Orbit](https://github.com/ashhart/Orbit) - iOS app for controlling your fleet.   (3 days ago)
-- [rpinho/coital-bench](https://github.com/rpinho/coital-bench) - COITAL-BENCH v3.0: Strictly blind clinical biomechanics arena across 29 frontier AI models from 8 US and Chinese labs (5 days ago)
+- [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) - 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python (today)
+- [TheBobPony/WinLeapgrade](https://github.com/TheBobPony/WinLeapgrade) - Upgrade Windows 2000, XP, Vista and 7 straight to much newer Windows and keep files, settings and programs. Patches your own setup ISO. (1 day ago)
+- [Dipti926/AritraShield](https://github.com/Dipti926/AritraShield) - A new take on the no-root firewall implementation for Android with additional features of increasing internet speed through network binding and adblocking  (1 day ago)
+- [WindySha/WinDroid](https://github.com/WindySha/WinDroid) - Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. (2 days ago)
+- [ashhart/Orbit](https://github.com/ashhart/Orbit) - iOS app for controlling your fleet.   (4 days ago)
 
 ### 👨🏻‍🤝‍👨🏻 Support Me
 
